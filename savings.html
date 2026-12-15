@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyFlow | Savings</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <h2>MoneyFlow<span>.</span></h2>
+            <p>PERSONAL FINANCE</p>
+        </div>
+
+        <nav>
+            <a href="index.html" class="nav-link">Dashboard</a>
+            <a href="expenses.html" class="nav-link">Expenses</a>
+            <a href="savings.html" class="nav-link active">Savings Goals</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Build better money habits.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="page-header">
+            <div>
+                <p class="eyebrow">YOUR FINANCIAL FUTURE</p>
+                <h1>Savings Goals</h1>
+                <p class="welcome-message">Small steps today, bigger goals tomorrow.</p>
+            </div>
+        </header>
+
+        <!-- Savings image -->
+        <section class="page-image">
+            <img
+                src="images/savings.png"
+                alt="A savings jar, coins, calculator, and savings goal planner"
+                width="1600"
+                height="1000"
+            >
+        </section>
+
+        <!-- Savings summary -->
+        <section class="summary-grid">
+
+            <article class="summary-card balance-card">
+                <p>Total Saved</p>
+                <h2 id="total-saved">$0.00</h2>
+                <span>Across all your goals</span>
+            </article>
+
+            <article class="summary-card">
+                <p>Monthly Target</p>
+                <h2 id="monthly-target">$0.00</h2>
+                <span>Your combined goal targets</span>
+            </article>
+
+            <article class="summary-card">
+                <p>Remaining to Save</p>
+                <h2 id="remaining-to-save">$0.00</h2>
+                <span>Until your goals are reached</span>
+            </article>
+
+            <article class="summary-card">
+                <p>Goals Completed</p>
+                <h2 id="completed-goals">0</h2>
+                <span>Goals you have reached</span>
+            </article>
+
+        </section>
+
+        <!-- Create savings goal -->
+        <section class="dashboard-card form-section">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Create a Savings Goal</h2>
+                    <p>Give yourself something to work toward.</p>
+                </div>
+            </div>
+
+            <form id="savings-form">
+
+                <div class="form-group">
+                    <label for="goal-name">Goal Name</label>
+                    <input
+                        type="text"
+                        id="goal-name"
+                        placeholder="Example: New laptop"
+                        required
+                    >
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="goal-target">Target Amount ($)</label>
+                        <input
+                            type="number"
+                            id="goal-target"
+                            min="0.01"
+                            step="0.01"
+                            placeholder="1000"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="goal-saved">Already Saved ($)</label>
+                        <input
+                            type="number"
+                            id="goal-saved"
+                            min="0"
+                            step="0.01"
+                            value="0"
+                        >
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-button">
+                    Create Goal
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Savings goals list -->
+        <section class="dashboard-card transactions-section">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Your Savings Goals</h2>
+                    <p>Keep track of your progress.</p>
+                </div>
+            </div>
+
+            <p id="savings-empty-message">
+                You haven't created any savings goals yet.
+            </p>
+
+            <div id="savings-goal-list"></div>
+
+        </section>
+
+        <footer class="page-footer">
+            <p>MoneyFlow © 2026. Take control of your money.</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/script.js"></script>
+<script src="js/savings.js"></script>
+
+</body>
+</html>

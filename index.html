@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyFlow | Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>MoneyFlow<span>.</span></h2>
+                <p>PERSONAL FINANCE</p>
+            </div>
+
+            <nav>
+                <a href="index.html" class="nav-link active">Dashboard</a>
+                <a href="expenses.html" class="nav-link">Expenses</a>
+                <a href="savings.html" class="nav-link">Savings Goals</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Take control of your money.</p>
+            </div>
+
+        </aside>
+
+        <main class="main-content">
+
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">YOUR FINANCIAL OVERVIEW</p>
+                    <h1>Dashboard</h1>
+                    <p class="welcome-message" id="welcome-message">
+                        Welcome back! Here's your financial summary.
+                    </p>
+                </div>
+
+                <button id="date-button" class="date-button">
+                    View today's date
+                </button>
+            </header>
+
+            <!-- Dashboard image -->
+            <section class="page-image">
+                <img
+                    src="./images/dashboard.png"
+                    alt="A laptop displaying a personal finance dashboard on a sage green desk"
+                    width="1600"
+                    height="1000"
+                >
+            </section>
+
+            <!-- Financial summary -->
+            <section class="summary-section" aria-label="Financial summary">
+
+                <article class="summary-card balance-card">
+                    <p>Total Balance</p>
+                    <h2 id="total-balance">$0.00</h2>
+                    <span>Your available balance</span>
+                </article>
+
+                <article class="summary-card">
+                    <p>Monthly Income</p>
+                    <h2 id="monthly-income">$0.00</h2>
+                    <span>Money coming in</span>
+                </article>
+
+                <article class="summary-card">
+                    <p>Monthly Expenses</p>
+                    <h2 id="monthly-expenses">$0.00</h2>
+                    <span>Money going out</span>
+                </article>
+
+                <article class="summary-card">
+                    <p>Remaining Budget</p>
+                    <h2 id="remaining-budget">$0.00</h2>
+                    <span>Available this month</span>
+                </article>
+
+            </section>
+
+            <!-- MoneyFlow video -->
+            <section class="dashboard-card video-section">
+
+                <div class="card-heading">
+                    <div>
+                        <h2>Build Better Money Habits</h2>
+                        <p>Small steps can make a big difference.</p>
+                    </div>
+                </div>
+
+                <video controls width="100%">
+                    <source src="./media/moneyflow.mp4" type="video/mp4">
+                    Your browser does not support the video element.
+                </video>
+
+            </section>
+
+            <!-- Spending overview -->
+            <section class="dashboard-grid" aria-label="Spending overview">
+
+                <article class="dashboard-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <h2>Spending Overview</h2>
+                            <p>Your spending throughout the week</p>
+                        </div>
+                    </div>
+
+                    <div class="chart-placeholder" id="weekly-chart">
+                        <p>Add expenses to see your spending chart.</p>
+                    </div>
+
+                </article>
+
+                <article class="dashboard-card">
+
+                    <h2>Spending Categories</h2>
+                    <p>Where your money goes</p>
+
+                    <div class="category-list" id="dashboard-categories">
+                        <p>Your spending categories will appear here.</p>
+                    </div>
+
+                </article>
+
+            </section>
+
+            <!-- Recent transactions -->
+            <section class="dashboard-card transactions-section">
+
+                <div class="card-heading">
+                    <div>
+                        <h2>Recent Transactions</h2>
+                        <p>A look at your latest activity</p>
+                    </div>
+
+                    <a href="expenses.html" class="view-all">View all</a>
+                </div>
+
+                <div class="transaction-list" id="dashboard-transactions">
+                    <p>No transactions yet. Add one on the Expenses page!</p>
+                </div>
+
+            </section>
+
+            <footer class="page-footer">
+                <p>MoneyFlow © 2026. Take control of your money.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
