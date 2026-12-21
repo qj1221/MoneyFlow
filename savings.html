@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -39,17 +39,21 @@
             </div>
         </header>
 
-        <!-- Savings image -->
         <section class="page-image">
             <img
-                src="images/savings.png"
+                src="./images/savings.png"
+                srcset="
+                    ./images/savings-480.png 480w,
+                    ./images/savings-960.png 960w,
+                    ./images/savings.png 1600w
+                "
+                sizes="100vw"
                 alt="A savings jar, coins, calculator, and savings goal planner"
                 width="1600"
                 height="1000"
             >
         </section>
 
-        <!-- Savings summary -->
         <section class="summary-grid">
 
             <article class="summary-card balance-card">
@@ -70,21 +74,15 @@
                 <span>Until your goals are reached</span>
             </article>
 
-            <article class="summary-card">
-                <p>Goals Completed</p>
-                <h2 id="completed-goals">0</h2>
-                <span>Goals you have reached</span>
-            </article>
-
         </section>
 
-        <!-- Create savings goal -->
-        <section class="dashboard-card form-section">
+        <!-- Add a savings goal -->
+        <section class="dashboard-card savings-form-section">
 
             <div class="card-heading">
                 <div>
                     <h2>Create a Savings Goal</h2>
-                    <p>Give yourself something to work toward.</p>
+                    <p>Set a target and track your progress.</p>
                 </div>
             </div>
 
@@ -107,49 +105,51 @@
                         <input
                             type="number"
                             id="goal-target"
-                            min="0.01"
-                            step="0.01"
                             placeholder="1000"
+                            min="1"
+                            step="0.01"
                             required
                         >
                     </div>
 
                     <div class="form-group">
-                        <label for="goal-saved">Already Saved ($)</label>
+                        <label for="goal-saved">Amount Already Saved ($)</label>
                         <input
                             type="number"
                             id="goal-saved"
+                            placeholder="0"
                             min="0"
                             step="0.01"
                             value="0"
+                            required
                         >
                     </div>
 
                 </div>
 
                 <button type="submit" class="submit-button">
-                    Create Goal
+                    Add Savings Goal
                 </button>
 
             </form>
 
         </section>
 
-        <!-- Savings goals list -->
-        <section class="dashboard-card transactions-section">
+        <!-- Savings goals -->
+        <section class="dashboard-card savings-goals-section">
 
             <div class="card-heading">
                 <div>
                     <h2>Your Savings Goals</h2>
-                    <p>Keep track of your progress.</p>
+                    <p>Track how close you are to reaching each goal.</p>
                 </div>
             </div>
 
-            <p id="savings-empty-message">
-                You haven't created any savings goals yet.
-            </p>
-
-            <div id="savings-goal-list"></div>
+            <div id="savings-goals-list" class="savings-goals-list">
+                <p id="savings-empty-message">
+                    No savings goals yet. Create your first goal above!
+                </p>
+            </div>
 
         </section>
 
@@ -158,10 +158,11 @@
         </footer>
 
     </main>
+
 </div>
 
-<script src="js/script.js"></script>
 <script src="js/savings.js"></script>
 
 </body>
 </html>
+```
