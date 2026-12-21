@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -51,6 +51,12 @@
             <section class="page-image">
                 <img
                     src="./images/dashboard.png"
+                    srcset="
+                        ./images/dashboard-480.png 480w,
+                        ./images/dashboard-960.png 960w,
+                        ./images/dashboard.png 1600w
+                    "
+                    sizes="100vw"
                     alt="A laptop displaying a personal finance dashboard on a sage green desk"
                     width="1600"
                     height="1000"
@@ -96,7 +102,7 @@
                     </div>
                 </div>
 
-                <video controls width="100%">
+                <video controls>
                     <source src="./media/moneyflow.mp4" type="video/mp4">
                     Your browser does not support the video element.
                 </video>
@@ -164,3 +170,4 @@
 
 </body>
 </html>
+```
